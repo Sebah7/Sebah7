@@ -2,7 +2,10 @@
 <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeno0bm16Z3Uyb2VvNDF2NXFkcXJsMjg2a3Vsb3Rta2huaHZ6cmduZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HzPtbOKyBoBFsK4hyc/giphy.gif" width="200"/>
 
 <h1 align="center">Hi 👋, I'm Sebah!</h1>
+
 <h2 align="left">A passionate Fullstack Opensource | Webdeveloper living in Sweden!</h2>
+
+<div></div>
 
 - 🔭 I’m currently exploring **Cloud development**
 
