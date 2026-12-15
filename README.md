@@ -7,13 +7,13 @@
 
 <div></div>
 
-- 🔭 I’m currently exploring **Cloud development**
+🔭 I’m currently exploring **Cloud development**
 
-- 🌱 Had a great intern period in [ULO](https://www.ulo.nu/) and learned about **Shopify Apps**
+🌱 Had a great intern period in [ULO](https://www.ulo.nu/) and learned about **Shopify Apps**
 
-- ☔ Latest School Projects: [Adventure Buddies](https://adventurebuddies.netlify.app/) | [Weather App](https://papaya-llama-1b694e.netlify.app/)
+☔ Latest School Projects: [Adventure Buddies](https://adventurebuddies.netlify.app/) | [Weather App](https://papaya-llama-1b694e.netlify.app/)
 
-- 💬 Ask me about **Docker, AWS, Laravel, PHP, HTML, CSS, Sass, CRUD, Angular, React JS, Advanced JS, jQuery, TypeScript, Git and Github!**
+💬 Ask me about **Docker, AWS, Laravel, PHP, HTML, CSS, Sass, CRUD, Angular, React JS, Advanced JS, jQuery, TypeScript, Git and Github!**
 
 
 <h2 align="center">Languages and Tools 🌠!</h2>
