@@ -4,10 +4,6 @@
 <h1 align="center">Hi 👋, I'm Sebah!</h1>
 <h2 align="left">A passionate Fullstack Opensource | Webdeveloper living in Sweden!</h2>
 
-</div>
-
-  <h2 align="center"> Lil Pointers and Facts ✅! </h2>
-
 - 🔭 I’m currently exploring **Cloud development**
 
 - 🌱 Had a great intern period in [ULO](https://www.ulo.nu/) and learned about **Shopify Apps**
