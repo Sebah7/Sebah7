@@ -4,7 +4,6 @@
 <h1 align="center">Hi 👋, I'm Sebah!</h1>
 <h2 align="left">A passionate Fullstack Opensource | Webdeveloper living in Sweden!</h2>
 
-<p align="center"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sebah7&theme=onedark" alt="sebah7"/></a></p>
 </div>
 
   <h2 align="center"> Lil Pointers and Facts ✅! </h2>
