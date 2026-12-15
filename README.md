@@ -7,13 +7,6 @@
 <p align="center"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sebah7&theme=onedark" alt="sebah7"/></a></p>
 </div>
 
-<br><br><br>
-
-  <h2 align="center"> School projects 🔗! </h2>
- - <a align="left" href="https://github.com/stars/Sebah7/lists/school-assignments">🎒 Chas Acadmey's Assignments</a>
-   <br>
-
-<br><br>
   <h2 align="center"> Lil Pointers and Facts ✅! </h2>
 
 - 🔭 I’m currently exploring **Cloud development**
@@ -22,12 +15,12 @@
 
 - ☔ Latest School Projects: [Adventure Buddies](https://adventurebuddies.netlify.app/) | [Weather App](https://papaya-llama-1b694e.netlify.app/)
 
-- 💬 Ask me about **Docker, Laravel, PHP, HTML, CSS, Sass, CRUD, Angular, React JS, Advanced JS, jQuery, TypeScript, Git and Github!**
+- 💬 Ask me about **Docker, AWS, Laravel, PHP, HTML, CSS, Sass, CRUD, Angular, React JS, Advanced JS, jQuery, TypeScript, Git and Github!**
 
-<br><br>
 
 <h2 align="center">Languages and Tools 🌠!</h2>
 <p align="left"> 
+<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.15.1/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
 <a href="https://angular.io" target="_blank" rel="noreferrer"><img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/></a>
 <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a> 
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a> 
