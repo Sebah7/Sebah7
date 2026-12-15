@@ -5,13 +5,6 @@
 <h2 align="left">A passionate Fullstack Opensource | Webdeveloper living in Sweden!</h2>
 
 <p align="center"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sebah7&theme=onedark" alt="sebah7"/></a></p>
-
-<h2 align="center">Lets Connect 🤝:</h2>
-<p align="left">
-<a href="sebah7-github-io.vercel.app">
-<img align="left" width="60" height="60" src="https://img.icons8.com/?size=100&id=RMOSvUQ2lycM&format=png&color=000000" /></a>
-<a href="https://linkedin.com/in/sebah-ismail-abubeker-361633bb/" target="blank">
-</p>
 </div>
 
 <br><br><br>
@@ -19,8 +12,7 @@
   <h2 align="center"> School projects 🔗! </h2>
  - <a align="left" href="https://github.com/stars/Sebah7/lists/school-assignments">🎒 Chas Acadmey's Assignments</a>
    <br>
-<!-- - <a align="left" href="https://github.com/stars/Sebah7/lists/code-alongs-mini-projects">💻 Code Alongs - Mini Projects</a>
- -->
+
 <br><br>
   <h2 align="center"> Lil Pointers and Facts ✅! </h2>
 
